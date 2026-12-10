@@ -1,13 +1,18 @@
 {
   "name": "reel-project",
   "version": "1.0.0",
-  "description": "My Remotion video",
-  "repository": {},
-  "license": "UNLICENSED",
+  "description": "Audio-first 9:16 Remotion reel pipeline: neural TTS lock, word-level captions, procedural mix, 2K QA-audited masters (Blood Oath 1975 pixel-art reel + eco explainer)",
+  "author": "Phuchung Bhutia (@phuchungbhutia)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phuchungbhutia/reel-project.git"
+  },
+  "homepage": "https://github.com/phuchungbhutia/reel-project",
+  "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
   },
-  "private": true,
+  "private": false,
   "dependencies": {
     "@remotion/cli": "4.0.549",
     "react": "19.3.1",
@@ -26,7 +31,12 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render:reel": "remotion render MyReel out/reel-raw.mp4",
+    "still:hook": "remotion still MyReel out/still-hook.png --frame=45",
+    "still:cta": "remotion still MyReel out/still-cta.png --frame=640",
+    "finish": "powershell -ExecutionPolicy Bypass -File scripts/finish.ps1",
+    "audit": "powershell -ExecutionPolicy Bypass -File scripts/audit.ps1"
   },
   "allowScripts": {
     "esbuild": false
