@@ -166,6 +166,10 @@ python scripts\mux_and_qa.py out\blood-oath-1975\video_silent.mp4 out\blood-oath
 
 Final master specs: **1440×2560 @30fps, H.264 `yuv420p`, AAC 48 kHz, −16.16 LUFS, TP −1.49 dBTP, 1876/1876 frames, 0 black/white/frozen probes.**
 
+### Render on demand — GitHub Actions (no local machine)
+
+`.github/workflows/render-reel.yml` renders the same masters in the cloud: in the repo's **Actions** tab choose **Render reel (on demand) → Run workflow**, pick the composition (`BloodOath1975` / `MyReel`), quality (`2k` = 1440×2560, `1080p` = native), and optionally *regenerate audio* (Blood Oath only — re-runs TTS + whisper alignment + mix; default reuses the committed prebuilt `mix.wav`/`shots.json` in `reel-assets/blood-oath-1975/`). When the run finishes, download the MP4 (plus QA report/contact sheet for Blood Oath) from the run's **Artifacts** section.
+
 ## The Eco Reel (`MyReel`)
 
 The original proof-of-concept in this repo (1080×1920, 690 frames): `npm run render:reel` → `npm run finish` (loudnorm to −14 LUFS/−1.5 dBTP, limited-range conversion, SHA256) → `npm run audit`. Publishing copy lives in `publish/metadata.md`. It shares the same safe-zone rules (top 150 px / bottom 250 px / sides 80 px) and QA philosophy as the Blood Oath pipeline.

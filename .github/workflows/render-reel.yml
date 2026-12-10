@@ -1,0 +1,133 @@
+name: Render reel (on demand)
+
+# Manual "render in the cloud" workflow: pick a composition + quality in the
+# Actions tab, download the finished MP4 from the run's Artifacts section.
+# No local machine needed. See README → "Render on demand (GitHub Actions)".
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Which composition to render"
+        type: choice
+        options:
+          - BloodOath1975
+          - MyReel
+        default: BloodOath1975
+        required: true
+      quality:
+        description: "Output size (2k = 1440x2560 via --scale 1.3333, 1080p = native 1080x1920)"
+        type: choice
+        options:
+          - 2k
+          - 1080p
+        default: 2k
+        required: true
+      regenerate_audio:
+        description: "BloodOath1975 only: re-run TTS + whisper + mix (slow, needs internet). Default uses the committed prebuilt mix in reel-assets/."
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system deps (Chromium for Remotion)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 ffmpeg
+
+      - name: Install Node deps
+        run: npm ci --loglevel=error
+
+      - name: Install Python deps (mux/QA minimum)
+        run: pip install --quiet numpy Pillow
+
+      - name: Install full audio deps (regeneration only)
+        if: inputs.composition == 'BloodOath1975' && inputs.regenerate_audio
+        run: pip install --quiet -r requirements.txt
+
+      - name: Regenerate narration + mix (optional)
+        if: inputs.composition == 'BloodOath1975' && inputs.regenerate_audio
+        run: |
+          python scripts/synth_blood_oath.py
+          python scripts/build_mix.py
+
+      - name: Ensure headless browser
+        run: npx remotion browser ensure
+
+      # ---------------- BloodOath1975: silent render + mux/QA ----------------
+      - name: Render BloodOath1975 picture track
+        if: inputs.composition == 'BloodOath1975'
+        run: |
+          SCALE="${{ inputs.quality == '2k' && '1.3333333333333333' || '1' }}"
+          npx remotion render BloodOath1975 out/blood-oath-1975/video_silent.mp4 --scale="$SCALE" --overwrite
+
+      - name: Mux + QA audit (BloodOath1975)
+        if: inputs.composition == 'BloodOath1975'
+        run: |
+          MIX="reel-assets/blood-oath-1975/mix.wav"
+          SHOTS="reel-assets/blood-oath-1975/shots.json"
+          if [ "${{ inputs.regenerate_audio }}" = "true" ]; then
+            MIX="out/blood-oath-1975/mix.wav"
+            SHOTS="out/blood-oath-1975/shots.json"
+          fi
+          python scripts/mux_and_qa.py \
+            out/blood-oath-1975/video_silent.mp4 "$MIX" \
+            out/blood-oath-1975/final_2k.mp4 \
+            out/blood-oath-1975/qa "$SHOTS"
+
+      - name: Upload BloodOath1975 master
+        if: inputs.composition == 'BloodOath1975'
+        uses: actions/upload-artifact@v4
+        with:
+          name: blood-oath-1975-${{ inputs.quality }}
+          path: |
+            out/blood-oath-1975/final_2k.mp4
+            out/blood-oath-1975/qa/report.md
+            out/blood-oath-1975/qa/sheet_final.jpg
+          if-no-files-found: error
+          retention-days: 14
+
+      # ---------------- MyReel (eco): render + loudnorm finish ----------------
+      - name: Render MyReel
+        if: inputs.composition == 'MyReel'
+        run: |
+          SCALE="${{ inputs.quality == '2k' && '1.3333333333333333' || '1' }}"
+          npx remotion render MyReel out/reel-raw.mp4 --scale="$SCALE" --overwrite
+
+      - name: Finish MyReel (range-convert + loudnorm, single pass)
+        if: inputs.composition == 'MyReel'
+        run: |
+          ffmpeg -y -v error -i out/reel-raw.mp4 \
+            -vf "scale=in_range=pc:out_range=tv,format=yuv420p" \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" \
+            -c:v libx264 -crf 18 -preset medium \
+            -c:a aac -b:a 192k -movflags +faststart \
+            out/reel-final.mp4
+          ffprobe -hide_banner out/reel-final.mp4 2>&1 | grep -E "Duration|Stream"
+
+      - name: Upload MyReel master
+        if: inputs.composition == 'MyReel'
+        uses: actions/upload-artifact@v4
+        with:
+          name: myreel-eco-${{ inputs.quality }}
+          path: out/reel-final.mp4
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,1095 @@
+{
+  "slug": "blood-oath-1975",
+  "title": "The 1975 Blood Oath at the Palace Gates",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 62.534,
+  "totalFrames": 1876,
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "pitch": "-3Hz"
+  },
+  "shots": [
+    {
+      "title": "Hook",
+      "nominal": 6.0,
+      "camera": "tracking-creep",
+      "filter": "warm-film",
+      "transition": "flash",
+      "hero": true,
+      "id": 1,
+      "narration": "On April 9, 1975, a fifty-two-year-old king walked alone down his blood-stained driveway toward armed troops at his gates.",
+      "file": "voice/beat01.mp3",
+      "durationSec": 6.384,
+      "ratePct": 50,
+      "log": {
+        "beat": 1,
+        "text": "On April 9, 1975, a fifty-two-year-old king walked alone down his blood-stained driveway toward armed troops at his gates.",
+        "naturalSec": 9.648,
+        "rate1": 35,
+        "dur1": 7.224,
+        "rate2": 50,
+        "dur2": 6.384,
+        "finalRate": 50,
+        "finalSec": 6.384,
+        "whisperWords": 20,
+        "scriptWords": 19
+      },
+      "startSec": 0.0,
+      "wordsAbs": [
+        {
+          "w": "On",
+          "startMs": 0,
+          "endMs": 146
+        },
+        {
+          "w": "April",
+          "startMs": 146,
+          "endMs": 438
+        },
+        {
+          "w": "9,",
+          "startMs": 438,
+          "endMs": 584
+        },
+        {
+          "w": "1975,",
+          "startMs": 584,
+          "endMs": 876
+        },
+        {
+          "w": "a",
+          "startMs": 876,
+          "endMs": 973
+        },
+        {
+          "w": "fifty-two-year-old",
+          "startMs": 973,
+          "endMs": 1897
+        },
+        {
+          "w": "king",
+          "startMs": 1897,
+          "endMs": 2140
+        },
+        {
+          "w": "walked",
+          "startMs": 2140,
+          "endMs": 2480
+        },
+        {
+          "w": "alone",
+          "startMs": 2480,
+          "endMs": 2772
+        },
+        {
+          "w": "down",
+          "startMs": 2772,
+          "endMs": 3015
+        },
+        {
+          "w": "his",
+          "startMs": 3015,
+          "endMs": 3209
+        },
+        {
+          "w": "blood-stained",
+          "startMs": 3209,
+          "endMs": 3890
+        },
+        {
+          "w": "driveway",
+          "startMs": 3890,
+          "endMs": 4328
+        },
+        {
+          "w": "toward",
+          "startMs": 4328,
+          "endMs": 4668
+        },
+        {
+          "w": "armed",
+          "startMs": 4668,
+          "endMs": 4960
+        },
+        {
+          "w": "troops",
+          "startMs": 4960,
+          "endMs": 5300
+        },
+        {
+          "w": "at",
+          "startMs": 5300,
+          "endMs": 5446
+        },
+        {
+          "w": "his",
+          "startMs": 5446,
+          "endMs": 5640
+        },
+        {
+          "w": "gates.",
+          "startMs": 5640,
+          "endMs": 5980
+        }
+      ],
+      "endSec": 6.534,
+      "startFrame": 0,
+      "endFrame": 196
+    },
+    {
+      "title": "The Siege",
+      "nominal": 7.0,
+      "camera": "zoom-creep",
+      "filter": "cool-mystery",
+      "transition": "whip-right",
+      "hero": false,
+      "id": 2,
+      "narration": "Hours earlier, five thousand Indian soldiers had surrounded Gangtok's royal palace to disarm Sikkim's tiny palace guard.",
+      "file": "voice/beat02.mp3",
+      "durationSec": 7.2,
+      "ratePct": 13,
+      "log": {
+        "beat": 2,
+        "text": "Hours earlier, five thousand Indian soldiers had surrounded Gangtok's royal palace to disarm Sikkim's tiny palace guard.",
+        "naturalSec": 7.896,
+        "rate1": 13,
+        "dur1": 7.2,
+        "finalRate": 13,
+        "finalSec": 7.2,
+        "whisperWords": 17,
+        "scriptWords": 17
+      },
+      "startSec": 6.534,
+      "wordsAbs": [
+        {
+          "w": "Hours",
+          "startMs": 6534,
+          "endMs": 6914
+        },
+        {
+          "w": "earlier,",
+          "startMs": 6914,
+          "endMs": 7314
+        },
+        {
+          "w": "five",
+          "startMs": 7874,
+          "endMs": 8034
+        },
+        {
+          "w": "thousand",
+          "startMs": 8034,
+          "endMs": 8374
+        },
+        {
+          "w": "Indian",
+          "startMs": 8374,
+          "endMs": 8534
+        },
+        {
+          "w": "soldiers",
+          "startMs": 8534,
+          "endMs": 8874
+        },
+        {
+          "w": "had",
+          "startMs": 8874,
+          "endMs": 9074
+        },
+        {
+          "w": "surrounded",
+          "startMs": 9074,
+          "endMs": 9514
+        },
+        {
+          "w": "Gangtok's",
+          "startMs": 9514,
+          "endMs": 10334
+        },
+        {
+          "w": "royal",
+          "startMs": 10334,
+          "endMs": 10554
+        },
+        {
+          "w": "palace",
+          "startMs": 10554,
+          "endMs": 10954
+        },
+        {
+          "w": "to",
+          "startMs": 10954,
+          "endMs": 11374
+        },
+        {
+          "w": "disarm",
+          "startMs": 11374,
+          "endMs": 11754
+        },
+        {
+          "w": "Sikkim's",
+          "startMs": 11754,
+          "endMs": 12374
+        },
+        {
+          "w": "tiny",
+          "startMs": 12374,
+          "endMs": 12774
+        },
+        {
+          "w": "palace",
+          "startMs": 12774,
+          "endMs": 13094
+        },
+        {
+          "w": "guard.",
+          "startMs": 13094,
+          "endMs": 13334
+        }
+      ],
+      "endSec": 13.884,
+      "startFrame": 196,
+      "endFrame": 417
+    },
+    {
+      "title": "The Gate Clash",
+      "nominal": 8.0,
+      "camera": "push-in",
+      "filter": "crimson-tension",
+      "transition": "whip-left",
+      "hero": true,
+      "id": 3,
+      "narration": "The takeover lasted just twenty minutes—but at the triple-archway gates, nineteen-year-old sentry Basant Kumar Chhetri levelled his rifle and was shot dead.",
+      "file": "voice/beat03.mp3",
+      "durationSec": 8.04,
+      "ratePct": 25,
+      "log": {
+        "beat": 3,
+        "text": "The takeover lasted just twenty minutes—but at the triple-archway gates, nineteen-year-old sentry Basant Kumar Chhetri levelled his rifle and was shot dead.",
+        "naturalSec": 10.032,
+        "rate1": 25,
+        "dur1": 8.04,
+        "finalRate": 25,
+        "finalSec": 8.04,
+        "whisperWords": 26,
+        "scriptWords": 23
+      },
+      "startSec": 13.884,
+      "wordsAbs": [
+        {
+          "w": "The",
+          "startMs": 13884,
+          "endMs": 14079
+        },
+        {
+          "w": "takeover",
+          "startMs": 14079,
+          "endMs": 14517
+        },
+        {
+          "w": "lasted",
+          "startMs": 14517,
+          "endMs": 14858
+        },
+        {
+          "w": "just",
+          "startMs": 14858,
+          "endMs": 15101
+        },
+        {
+          "w": "twenty",
+          "startMs": 15101,
+          "endMs": 15442
+        },
+        {
+          "w": "minutes",
+          "startMs": 15442,
+          "endMs": 15831
+        },
+        {
+          "w": "but",
+          "startMs": 15831,
+          "endMs": 16026
+        },
+        {
+          "w": "at",
+          "startMs": 16026,
+          "endMs": 16172
+        },
+        {
+          "w": "the",
+          "startMs": 16172,
+          "endMs": 16367
+        },
+        {
+          "w": "triple-archway",
+          "startMs": 16367,
+          "endMs": 17097
+        },
+        {
+          "w": "gates,",
+          "startMs": 17097,
+          "endMs": 17438
+        },
+        {
+          "w": "nineteen-year-old",
+          "startMs": 17438,
+          "endMs": 18314
+        },
+        {
+          "w": "sentry",
+          "startMs": 18314,
+          "endMs": 18655
+        },
+        {
+          "w": "Basant",
+          "startMs": 18655,
+          "endMs": 18996
+        },
+        {
+          "w": "Kumar",
+          "startMs": 18996,
+          "endMs": 19288
+        },
+        {
+          "w": "Chhetri",
+          "startMs": 19288,
+          "endMs": 19677
+        },
+        {
+          "w": "levelled",
+          "startMs": 19677,
+          "endMs": 20115
+        },
+        {
+          "w": "his",
+          "startMs": 20115,
+          "endMs": 20310
+        },
+        {
+          "w": "rifle",
+          "startMs": 20310,
+          "endMs": 20602
+        },
+        {
+          "w": "and",
+          "startMs": 20602,
+          "endMs": 20797
+        },
+        {
+          "w": "was",
+          "startMs": 20797,
+          "endMs": 20992
+        },
+        {
+          "w": "shot",
+          "startMs": 20992,
+          "endMs": 21235
+        },
+        {
+          "w": "dead.",
+          "startMs": 21235,
+          "endMs": 21524
+        }
+      ],
+      "endSec": 22.074,
+      "startFrame": 417,
+      "endFrame": 662
+    },
+    {
+      "title": "House Arrest",
+      "nominal": 8.0,
+      "camera": "lateral-pan-creep",
+      "filter": "cool-mystery",
+      "transition": "dip",
+      "hero": false,
+      "id": 4,
+      "narration": "By afternoon, soldiers ringed the palace lawns every fifty yards, and the Chogyal was a prisoner in his own home.",
+      "file": "voice/beat04.mp3",
+      "durationSec": 7.824,
+      "ratePct": -9,
+      "log": {
+        "beat": 4,
+        "text": "By afternoon, soldiers ringed the palace lawns every fifty yards, and the Chogyal was a prisoner in his own home.",
+        "naturalSec": 7.272,
+        "rate1": -9,
+        "dur1": 7.824,
+        "finalRate": -9,
+        "finalSec": 7.824,
+        "whisperWords": 20,
+        "scriptWords": 20
+      },
+      "startSec": 22.074,
+      "wordsAbs": [
+        {
+          "w": "By",
+          "startMs": 22074,
+          "endMs": 22354
+        },
+        {
+          "w": "afternoon,",
+          "startMs": 22354,
+          "endMs": 23014
+        },
+        {
+          "w": "soldiers",
+          "startMs": 23614,
+          "endMs": 23974
+        },
+        {
+          "w": "ringed",
+          "startMs": 23974,
+          "endMs": 24394
+        },
+        {
+          "w": "the",
+          "startMs": 24394,
+          "endMs": 24554
+        },
+        {
+          "w": "palace",
+          "startMs": 24554,
+          "endMs": 24894
+        },
+        {
+          "w": "lawns",
+          "startMs": 24894,
+          "endMs": 25534
+        },
+        {
+          "w": "every",
+          "startMs": 25534,
+          "endMs": 26014
+        },
+        {
+          "w": "fifty",
+          "startMs": 26014,
+          "endMs": 26494
+        },
+        {
+          "w": "yards,",
+          "startMs": 26494,
+          "endMs": 26914
+        },
+        {
+          "w": "and",
+          "startMs": 27374,
+          "endMs": 27454
+        },
+        {
+          "w": "the",
+          "startMs": 27454,
+          "endMs": 27534
+        },
+        {
+          "w": "Chogyal",
+          "startMs": 27534,
+          "endMs": 27974
+        },
+        {
+          "w": "was",
+          "startMs": 27974,
+          "endMs": 28174
+        },
+        {
+          "w": "a",
+          "startMs": 28174,
+          "endMs": 28254
+        },
+        {
+          "w": "prisoner",
+          "startMs": 28254,
+          "endMs": 28634
+        },
+        {
+          "w": "in",
+          "startMs": 28634,
+          "endMs": 28874
+        },
+        {
+          "w": "his",
+          "startMs": 28874,
+          "endMs": 28974
+        },
+        {
+          "w": "own",
+          "startMs": 28974,
+          "endMs": 29134
+        },
+        {
+          "w": "home.",
+          "startMs": 29134,
+          "endMs": 29434
+        }
+      ],
+      "endSec": 30.048,
+      "startFrame": 662,
+      "endFrame": 901
+    },
+    {
+      "title": "The Lonely Walk",
+      "nominal": 8.0,
+      "camera": "dolly-back",
+      "filter": "warm-film",
+      "transition": "whip-up",
+      "hero": true,
+      "id": 5,
+      "narration": "As evening fell, Palden Thondup Namgyal put on his khaki Colonel-in-Chief uniform, told his son to stay back, and walked down to the gates alone.",
+      "file": "voice/beat05.mp3",
+      "durationSec": 7.992,
+      "ratePct": 19,
+      "log": {
+        "beat": 5,
+        "text": "As evening fell, Palden Thondup Namgyal put on his khaki Colonel-in-Chief uniform, told his son to stay back, and walked down to the gates alone.",
+        "naturalSec": 9.528,
+        "rate1": 19,
+        "dur1": 7.992,
+        "finalRate": 19,
+        "finalSec": 7.992,
+        "whisperWords": 28,
+        "scriptWords": 25
+      },
+      "startSec": 30.048,
+      "wordsAbs": [
+        {
+          "w": "As",
+          "startMs": 30048,
+          "endMs": 30205
+        },
+        {
+          "w": "evening",
+          "startMs": 30205,
+          "endMs": 30624
+        },
+        {
+          "w": "fell,",
+          "startMs": 30624,
+          "endMs": 30938
+        },
+        {
+          "w": "Palden",
+          "startMs": 30938,
+          "endMs": 31304
+        },
+        {
+          "w": "Thondup",
+          "startMs": 31304,
+          "endMs": 31723
+        },
+        {
+          "w": "Namgyal",
+          "startMs": 31723,
+          "endMs": 32142
+        },
+        {
+          "w": "put",
+          "startMs": 32142,
+          "endMs": 32351
+        },
+        {
+          "w": "on",
+          "startMs": 32351,
+          "endMs": 32508
+        },
+        {
+          "w": "his",
+          "startMs": 32508,
+          "endMs": 32717
+        },
+        {
+          "w": "khaki",
+          "startMs": 32717,
+          "endMs": 33031
+        },
+        {
+          "w": "Colonel-in-Chief",
+          "startMs": 33031,
+          "endMs": 33921
+        },
+        {
+          "w": "uniform,",
+          "startMs": 33921,
+          "endMs": 34392
+        },
+        {
+          "w": "told",
+          "startMs": 34392,
+          "endMs": 34654
+        },
+        {
+          "w": "his",
+          "startMs": 34654,
+          "endMs": 34863
+        },
+        {
+          "w": "son",
+          "startMs": 34863,
+          "endMs": 35072
+        },
+        {
+          "w": "to",
+          "startMs": 35072,
+          "endMs": 35229
+        },
+        {
+          "w": "stay",
+          "startMs": 35229,
+          "endMs": 35491
+        },
+        {
+          "w": "back,",
+          "startMs": 35491,
+          "endMs": 35805
+        },
+        {
+          "w": "and",
+          "startMs": 35805,
+          "endMs": 36014
+        },
+        {
+          "w": "walked",
+          "startMs": 36014,
+          "endMs": 36380
+        },
+        {
+          "w": "down",
+          "startMs": 36380,
+          "endMs": 36642
+        },
+        {
+          "w": "to",
+          "startMs": 36642,
+          "endMs": 36799
+        },
+        {
+          "w": "the",
+          "startMs": 36799,
+          "endMs": 37008
+        },
+        {
+          "w": "gates",
+          "startMs": 37008,
+          "endMs": 37322
+        },
+        {
+          "w": "alone.",
+          "startMs": 37322,
+          "endMs": 37688
+        }
+      ],
+      "endSec": 38.19,
+      "startFrame": 901,
+      "endFrame": 1146
+    },
+    {
+      "title": "The Discovery",
+      "nominal": 9.0,
+      "camera": "push-in",
+      "filter": "crimson-tension",
+      "transition": "dip",
+      "hero": true,
+      "id": 6,
+      "narration": "Inside a sentry box, he found Chhetri's body—draped in Sikkim's white-and-crimson national flag, stained dark with blood.",
+      "file": "voice/beat06.mp3",
+      "durationSec": 8.928,
+      "ratePct": -5,
+      "log": {
+        "beat": 6,
+        "text": "Inside a sentry box, he found Chhetri's body—draped in Sikkim's white-and-crimson national flag, stained dark with blood.",
+        "naturalSec": 8.52,
+        "rate1": -5,
+        "dur1": 8.928,
+        "finalRate": -5,
+        "finalSec": 8.928,
+        "whisperWords": 20,
+        "scriptWords": 18
+      },
+      "startSec": 38.19,
+      "wordsAbs": [
+        {
+          "w": "Inside",
+          "startMs": 38190,
+          "endMs": 38677
+        },
+        {
+          "w": "a",
+          "startMs": 38677,
+          "endMs": 38816
+        },
+        {
+          "w": "sentry",
+          "startMs": 38816,
+          "endMs": 39303
+        },
+        {
+          "w": "box,",
+          "startMs": 39303,
+          "endMs": 39651
+        },
+        {
+          "w": "he",
+          "startMs": 39651,
+          "endMs": 39860
+        },
+        {
+          "w": "found",
+          "startMs": 39860,
+          "endMs": 40277
+        },
+        {
+          "w": "Chhetri's",
+          "startMs": 40277,
+          "endMs": 40972
+        },
+        {
+          "w": "body",
+          "startMs": 40972,
+          "endMs": 41320
+        },
+        {
+          "w": "draped",
+          "startMs": 41320,
+          "endMs": 41807
+        },
+        {
+          "w": "in",
+          "startMs": 41807,
+          "endMs": 42016
+        },
+        {
+          "w": "Sikkim's",
+          "startMs": 42016,
+          "endMs": 42642
+        },
+        {
+          "w": "white-and-crimson",
+          "startMs": 42642,
+          "endMs": 43893
+        },
+        {
+          "w": "national",
+          "startMs": 43893,
+          "endMs": 44519
+        },
+        {
+          "w": "flag,",
+          "startMs": 44519,
+          "endMs": 44936
+        },
+        {
+          "w": "stained",
+          "startMs": 44936,
+          "endMs": 45492
+        },
+        {
+          "w": "dark",
+          "startMs": 45492,
+          "endMs": 45840
+        },
+        {
+          "w": "with",
+          "startMs": 45840,
+          "endMs": 46188
+        },
+        {
+          "w": "blood.",
+          "startMs": 46188,
+          "endMs": 46670
+        }
+      ],
+      "endSec": 47.268,
+      "startFrame": 1146,
+      "endFrame": 1418
+    },
+    {
+      "title": "The Blood Oath",
+      "nominal": 8.0,
+      "camera": "tilt-up-creep",
+      "filter": "crimson-tension",
+      "transition": "flash",
+      "hero": true,
+      "id": 7,
+      "narration": "In front of watching generals and soldiers, the king knelt, dipped his right finger in the sentry's blood, and smeared it across his forehead.",
+      "file": "voice/beat07.mp3",
+      "durationSec": 8.232,
+      "ratePct": 7,
+      "log": {
+        "beat": 7,
+        "text": "In front of watching generals and soldiers, the king knelt, dipped his right finger in the sentry's blood, and smeared it across his forehead.",
+        "naturalSec": 8.568,
+        "rate1": 7,
+        "dur1": 8.232,
+        "finalRate": 7,
+        "finalSec": 8.232,
+        "whisperWords": 24,
+        "scriptWords": 24
+      },
+      "startSec": 47.268,
+      "wordsAbs": [
+        {
+          "w": "In",
+          "startMs": 47268,
+          "endMs": 47468
+        },
+        {
+          "w": "front",
+          "startMs": 47468,
+          "endMs": 47648
+        },
+        {
+          "w": "of",
+          "startMs": 47648,
+          "endMs": 47828
+        },
+        {
+          "w": "watching",
+          "startMs": 47828,
+          "endMs": 48168
+        },
+        {
+          "w": "generals",
+          "startMs": 48168,
+          "endMs": 48588
+        },
+        {
+          "w": "and",
+          "startMs": 48588,
+          "endMs": 48828
+        },
+        {
+          "w": "soldiers,",
+          "startMs": 48828,
+          "endMs": 49268
+        },
+        {
+          "w": "the",
+          "startMs": 49808,
+          "endMs": 49868
+        },
+        {
+          "w": "king",
+          "startMs": 49868,
+          "endMs": 50088
+        },
+        {
+          "w": "knelt,",
+          "startMs": 50088,
+          "endMs": 50608
+        },
+        {
+          "w": "dipped",
+          "startMs": 50608,
+          "endMs": 50968
+        },
+        {
+          "w": "his",
+          "startMs": 50968,
+          "endMs": 51148
+        },
+        {
+          "w": "right",
+          "startMs": 51148,
+          "endMs": 51328
+        },
+        {
+          "w": "finger",
+          "startMs": 51328,
+          "endMs": 51848
+        },
+        {
+          "w": "in",
+          "startMs": 51848,
+          "endMs": 52088
+        },
+        {
+          "w": "the",
+          "startMs": 52088,
+          "endMs": 52188
+        },
+        {
+          "w": "sentry's",
+          "startMs": 52188,
+          "endMs": 52548
+        },
+        {
+          "w": "blood,",
+          "startMs": 52548,
+          "endMs": 52928
+        },
+        {
+          "w": "and",
+          "startMs": 52928,
+          "endMs": 53548
+        },
+        {
+          "w": "smeared",
+          "startMs": 53548,
+          "endMs": 54068
+        },
+        {
+          "w": "it",
+          "startMs": 54068,
+          "endMs": 54188
+        },
+        {
+          "w": "across",
+          "startMs": 54188,
+          "endMs": 54488
+        },
+        {
+          "w": "his",
+          "startMs": 54488,
+          "endMs": 54708
+        },
+        {
+          "w": "forehead.",
+          "startMs": 54708,
+          "endMs": 55008
+        }
+      ],
+      "endSec": 55.65,
+      "startFrame": 1418,
+      "endFrame": 1670
+    },
+    {
+      "title": "Closing",
+      "nominal": 6.0,
+      "camera": "zoom-creep",
+      "filter": "golden-cinema",
+      "transition": "dip",
+      "hero": false,
+      "id": 8,
+      "narration": "It was an ancient Himalayan blood oath—honouring a fallen Nepalese guard, and sealing the final night of a three-hundred-year dynasty.",
+      "file": "voice/beat08.mp3",
+      "durationSec": 6.384,
+      "ratePct": 47,
+      "log": {
+        "beat": 8,
+        "text": "It was an ancient Himalayan blood oath—honouring a fallen Nepalese guard, and sealing the final night of a three-hundred-year dynasty.",
+        "naturalSec": 9.192,
+        "rate1": 35,
+        "dur1": 6.72,
+        "rate2": 47,
+        "dur2": 6.384,
+        "finalRate": 47,
+        "finalSec": 6.384,
+        "whisperWords": 22,
+        "scriptWords": 21
+      },
+      "startSec": 55.65,
+      "wordsAbs": [
+        {
+          "w": "It",
+          "startMs": 55650,
+          "endMs": 55783
+        },
+        {
+          "w": "was",
+          "startMs": 55783,
+          "endMs": 55961
+        },
+        {
+          "w": "an",
+          "startMs": 55961,
+          "endMs": 56094
+        },
+        {
+          "w": "ancient",
+          "startMs": 56094,
+          "endMs": 56450
+        },
+        {
+          "w": "Himalayan",
+          "startMs": 56450,
+          "endMs": 56894
+        },
+        {
+          "w": "blood",
+          "startMs": 56894,
+          "endMs": 57161
+        },
+        {
+          "w": "oath",
+          "startMs": 57161,
+          "endMs": 57383
+        },
+        {
+          "w": "honouring",
+          "startMs": 57383,
+          "endMs": 57827
+        },
+        {
+          "w": "a",
+          "startMs": 57827,
+          "endMs": 57916
+        },
+        {
+          "w": "fallen",
+          "startMs": 57916,
+          "endMs": 58227
+        },
+        {
+          "w": "Nepalese",
+          "startMs": 58227,
+          "endMs": 58627
+        },
+        {
+          "w": "guard,",
+          "startMs": 58627,
+          "endMs": 58938
+        },
+        {
+          "w": "and",
+          "startMs": 58938,
+          "endMs": 59116
+        },
+        {
+          "w": "sealing",
+          "startMs": 59116,
+          "endMs": 59472
+        },
+        {
+          "w": "the",
+          "startMs": 59472,
+          "endMs": 59650
+        },
+        {
+          "w": "final",
+          "startMs": 59650,
+          "endMs": 59917
+        },
+        {
+          "w": "night",
+          "startMs": 59917,
+          "endMs": 60184
+        },
+        {
+          "w": "of",
+          "startMs": 60184,
+          "endMs": 60317
+        },
+        {
+          "w": "a",
+          "startMs": 60317,
+          "endMs": 60406
+        },
+        {
+          "w": "three-hundred-year",
+          "startMs": 60406,
+          "endMs": 61250
+        },
+        {
+          "w": "dynasty.",
+          "startMs": 61250,
+          "endMs": 61650
+        }
+      ],
+      "endSec": 62.534,
+      "startFrame": 1670,
+      "endFrame": 1876
+    }
+  ]
+}

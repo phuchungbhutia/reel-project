@@ -1,0 +1,1611 @@
+{
+  "slug": "blood-oath-1975",
+  "fps": 30,
+  "captions": [
+    {
+      "text": "On April 9,",
+      "startMs": 0,
+      "endMs": 584,
+      "timestampMs": 0,
+      "confidence": null,
+      "words": [
+        {
+          "w": "On",
+          "startMs": 0,
+          "endMs": 146,
+          "highlight": false
+        },
+        {
+          "w": "April",
+          "startMs": 146,
+          "endMs": 438,
+          "highlight": true
+        },
+        {
+          "w": "9,",
+          "startMs": 438,
+          "endMs": 584,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "1975,",
+      "startMs": 584,
+      "endMs": 876,
+      "timestampMs": 584,
+      "confidence": null,
+      "words": [
+        {
+          "w": "1975,",
+          "startMs": 584,
+          "endMs": 876,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "a fifty-two-year-old king",
+      "startMs": 876,
+      "endMs": 2140,
+      "timestampMs": 876,
+      "confidence": null,
+      "words": [
+        {
+          "w": "a",
+          "startMs": 876,
+          "endMs": 973,
+          "highlight": false
+        },
+        {
+          "w": "fifty-two-year-old",
+          "startMs": 973,
+          "endMs": 1897,
+          "highlight": false
+        },
+        {
+          "w": "king",
+          "startMs": 1897,
+          "endMs": 2140,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "walked alone down",
+      "startMs": 2140,
+      "endMs": 3015,
+      "timestampMs": 2140,
+      "confidence": null,
+      "words": [
+        {
+          "w": "walked",
+          "startMs": 2140,
+          "endMs": 2480,
+          "highlight": false
+        },
+        {
+          "w": "alone",
+          "startMs": 2480,
+          "endMs": 2772,
+          "highlight": true
+        },
+        {
+          "w": "down",
+          "startMs": 2772,
+          "endMs": 3015,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "his blood-stained driveway",
+      "startMs": 3015,
+      "endMs": 4328,
+      "timestampMs": 3015,
+      "confidence": null,
+      "words": [
+        {
+          "w": "his",
+          "startMs": 3015,
+          "endMs": 3209,
+          "highlight": false
+        },
+        {
+          "w": "blood-stained",
+          "startMs": 3209,
+          "endMs": 3890,
+          "highlight": true
+        },
+        {
+          "w": "driveway",
+          "startMs": 3890,
+          "endMs": 4328,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "toward armed troops",
+      "startMs": 4328,
+      "endMs": 5300,
+      "timestampMs": 4328,
+      "confidence": null,
+      "words": [
+        {
+          "w": "toward",
+          "startMs": 4328,
+          "endMs": 4668,
+          "highlight": false
+        },
+        {
+          "w": "armed",
+          "startMs": 4668,
+          "endMs": 4960,
+          "highlight": false
+        },
+        {
+          "w": "troops",
+          "startMs": 4960,
+          "endMs": 5300,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "at his",
+      "startMs": 5300,
+      "endMs": 5640,
+      "timestampMs": 5300,
+      "confidence": null,
+      "words": [
+        {
+          "w": "at",
+          "startMs": 5300,
+          "endMs": 5446,
+          "highlight": false
+        },
+        {
+          "w": "his",
+          "startMs": 5446,
+          "endMs": 5640,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "gates.",
+      "startMs": 5640,
+      "endMs": 5980,
+      "timestampMs": 5640,
+      "confidence": null,
+      "words": [
+        {
+          "w": "gates.",
+          "startMs": 5640,
+          "endMs": 5980,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "Hours earlier,",
+      "startMs": 6534,
+      "endMs": 7314,
+      "timestampMs": 6534,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Hours",
+          "startMs": 6534,
+          "endMs": 6914,
+          "highlight": false
+        },
+        {
+          "w": "earlier,",
+          "startMs": 6914,
+          "endMs": 7314,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "five thousand Indian",
+      "startMs": 7874,
+      "endMs": 8534,
+      "timestampMs": 7874,
+      "confidence": null,
+      "words": [
+        {
+          "w": "five",
+          "startMs": 7874,
+          "endMs": 8034,
+          "highlight": true
+        },
+        {
+          "w": "thousand",
+          "startMs": 8034,
+          "endMs": 8374,
+          "highlight": true
+        },
+        {
+          "w": "Indian",
+          "startMs": 8374,
+          "endMs": 8534,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "soldiers had surrounded",
+      "startMs": 8534,
+      "endMs": 9514,
+      "timestampMs": 8534,
+      "confidence": null,
+      "words": [
+        {
+          "w": "soldiers",
+          "startMs": 8534,
+          "endMs": 8874,
+          "highlight": true
+        },
+        {
+          "w": "had",
+          "startMs": 8874,
+          "endMs": 9074,
+          "highlight": false
+        },
+        {
+          "w": "surrounded",
+          "startMs": 9074,
+          "endMs": 9514,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "Gangtok's royal palace",
+      "startMs": 9514,
+      "endMs": 10954,
+      "timestampMs": 9514,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Gangtok's",
+          "startMs": 9514,
+          "endMs": 10334,
+          "highlight": false
+        },
+        {
+          "w": "royal",
+          "startMs": 10334,
+          "endMs": 10554,
+          "highlight": false
+        },
+        {
+          "w": "palace",
+          "startMs": 10554,
+          "endMs": 10954,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "to disarm Sikkim's",
+      "startMs": 10954,
+      "endMs": 12374,
+      "timestampMs": 10954,
+      "confidence": null,
+      "words": [
+        {
+          "w": "to",
+          "startMs": 10954,
+          "endMs": 11374,
+          "highlight": false
+        },
+        {
+          "w": "disarm",
+          "startMs": 11374,
+          "endMs": 11754,
+          "highlight": false
+        },
+        {
+          "w": "Sikkim's",
+          "startMs": 11754,
+          "endMs": 12374,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "tiny palace guard.",
+      "startMs": 12374,
+      "endMs": 13334,
+      "timestampMs": 12374,
+      "confidence": null,
+      "words": [
+        {
+          "w": "tiny",
+          "startMs": 12374,
+          "endMs": 12774,
+          "highlight": false
+        },
+        {
+          "w": "palace",
+          "startMs": 12774,
+          "endMs": 13094,
+          "highlight": true
+        },
+        {
+          "w": "guard.",
+          "startMs": 13094,
+          "endMs": 13334,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "The takeover lasted",
+      "startMs": 13884,
+      "endMs": 14858,
+      "timestampMs": 13884,
+      "confidence": null,
+      "words": [
+        {
+          "w": "The",
+          "startMs": 13884,
+          "endMs": 14079,
+          "highlight": false
+        },
+        {
+          "w": "takeover",
+          "startMs": 14079,
+          "endMs": 14517,
+          "highlight": false
+        },
+        {
+          "w": "lasted",
+          "startMs": 14517,
+          "endMs": 14858,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "just twenty minutes",
+      "startMs": 14858,
+      "endMs": 15831,
+      "timestampMs": 14858,
+      "confidence": null,
+      "words": [
+        {
+          "w": "just",
+          "startMs": 14858,
+          "endMs": 15101,
+          "highlight": false
+        },
+        {
+          "w": "twenty",
+          "startMs": 15101,
+          "endMs": 15442,
+          "highlight": true
+        },
+        {
+          "w": "minutes",
+          "startMs": 15442,
+          "endMs": 15831,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "but at",
+      "startMs": 15831,
+      "endMs": 16172,
+      "timestampMs": 15831,
+      "confidence": null,
+      "words": [
+        {
+          "w": "but",
+          "startMs": 15831,
+          "endMs": 16026,
+          "highlight": false
+        },
+        {
+          "w": "at",
+          "startMs": 16026,
+          "endMs": 16172,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "the triple-archway gates,",
+      "startMs": 16172,
+      "endMs": 17438,
+      "timestampMs": 16172,
+      "confidence": null,
+      "words": [
+        {
+          "w": "the",
+          "startMs": 16172,
+          "endMs": 16367,
+          "highlight": false
+        },
+        {
+          "w": "triple-archway",
+          "startMs": 16367,
+          "endMs": 17097,
+          "highlight": false
+        },
+        {
+          "w": "gates,",
+          "startMs": 17097,
+          "endMs": 17438,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "nineteen-year-old sentry Basant",
+      "startMs": 17438,
+      "endMs": 18996,
+      "timestampMs": 17438,
+      "confidence": null,
+      "words": [
+        {
+          "w": "nineteen-year-old",
+          "startMs": 17438,
+          "endMs": 18314,
+          "highlight": false
+        },
+        {
+          "w": "sentry",
+          "startMs": 18314,
+          "endMs": 18655,
+          "highlight": false
+        },
+        {
+          "w": "Basant",
+          "startMs": 18655,
+          "endMs": 18996,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "Kumar Chhetri levelled",
+      "startMs": 18996,
+      "endMs": 20115,
+      "timestampMs": 18996,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Kumar",
+          "startMs": 18996,
+          "endMs": 19288,
+          "highlight": false
+        },
+        {
+          "w": "Chhetri",
+          "startMs": 19288,
+          "endMs": 19677,
+          "highlight": false
+        },
+        {
+          "w": "levelled",
+          "startMs": 19677,
+          "endMs": 20115,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "his rifle and",
+      "startMs": 20115,
+      "endMs": 20797,
+      "timestampMs": 20115,
+      "confidence": null,
+      "words": [
+        {
+          "w": "his",
+          "startMs": 20115,
+          "endMs": 20310,
+          "highlight": false
+        },
+        {
+          "w": "rifle",
+          "startMs": 20310,
+          "endMs": 20602,
+          "highlight": true
+        },
+        {
+          "w": "and",
+          "startMs": 20602,
+          "endMs": 20797,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "was shot dead.",
+      "startMs": 20797,
+      "endMs": 21524,
+      "timestampMs": 20797,
+      "confidence": null,
+      "words": [
+        {
+          "w": "was",
+          "startMs": 20797,
+          "endMs": 20992,
+          "highlight": false
+        },
+        {
+          "w": "shot",
+          "startMs": 20992,
+          "endMs": 21235,
+          "highlight": true
+        },
+        {
+          "w": "dead.",
+          "startMs": 21235,
+          "endMs": 21524,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "By afternoon,",
+      "startMs": 22074,
+      "endMs": 23014,
+      "timestampMs": 22074,
+      "confidence": null,
+      "words": [
+        {
+          "w": "By",
+          "startMs": 22074,
+          "endMs": 22354,
+          "highlight": false
+        },
+        {
+          "w": "afternoon,",
+          "startMs": 22354,
+          "endMs": 23014,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "soldiers ringed the",
+      "startMs": 23614,
+      "endMs": 24554,
+      "timestampMs": 23614,
+      "confidence": null,
+      "words": [
+        {
+          "w": "soldiers",
+          "startMs": 23614,
+          "endMs": 23974,
+          "highlight": true
+        },
+        {
+          "w": "ringed",
+          "startMs": 23974,
+          "endMs": 24394,
+          "highlight": false
+        },
+        {
+          "w": "the",
+          "startMs": 24394,
+          "endMs": 24554,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "palace lawns every",
+      "startMs": 24554,
+      "endMs": 26014,
+      "timestampMs": 24554,
+      "confidence": null,
+      "words": [
+        {
+          "w": "palace",
+          "startMs": 24554,
+          "endMs": 24894,
+          "highlight": true
+        },
+        {
+          "w": "lawns",
+          "startMs": 24894,
+          "endMs": 25534,
+          "highlight": false
+        },
+        {
+          "w": "every",
+          "startMs": 25534,
+          "endMs": 26014,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "fifty yards,",
+      "startMs": 26014,
+      "endMs": 26914,
+      "timestampMs": 26014,
+      "confidence": null,
+      "words": [
+        {
+          "w": "fifty",
+          "startMs": 26014,
+          "endMs": 26494,
+          "highlight": true
+        },
+        {
+          "w": "yards,",
+          "startMs": 26494,
+          "endMs": 26914,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "and the",
+      "startMs": 27374,
+      "endMs": 27534,
+      "timestampMs": 27374,
+      "confidence": null,
+      "words": [
+        {
+          "w": "and",
+          "startMs": 27374,
+          "endMs": 27454,
+          "highlight": false
+        },
+        {
+          "w": "the",
+          "startMs": 27454,
+          "endMs": 27534,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "Chogyal was",
+      "startMs": 27534,
+      "endMs": 28174,
+      "timestampMs": 27534,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Chogyal",
+          "startMs": 27534,
+          "endMs": 27974,
+          "highlight": false
+        },
+        {
+          "w": "was",
+          "startMs": 27974,
+          "endMs": 28174,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "a prisoner in",
+      "startMs": 28174,
+      "endMs": 28874,
+      "timestampMs": 28174,
+      "confidence": null,
+      "words": [
+        {
+          "w": "a",
+          "startMs": 28174,
+          "endMs": 28254,
+          "highlight": false
+        },
+        {
+          "w": "prisoner",
+          "startMs": 28254,
+          "endMs": 28634,
+          "highlight": true
+        },
+        {
+          "w": "in",
+          "startMs": 28634,
+          "endMs": 28874,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "his own home.",
+      "startMs": 28874,
+      "endMs": 29434,
+      "timestampMs": 28874,
+      "confidence": null,
+      "words": [
+        {
+          "w": "his",
+          "startMs": 28874,
+          "endMs": 28974,
+          "highlight": false
+        },
+        {
+          "w": "own",
+          "startMs": 28974,
+          "endMs": 29134,
+          "highlight": false
+        },
+        {
+          "w": "home.",
+          "startMs": 29134,
+          "endMs": 29434,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "As evening fell,",
+      "startMs": 30048,
+      "endMs": 30938,
+      "timestampMs": 30048,
+      "confidence": null,
+      "words": [
+        {
+          "w": "As",
+          "startMs": 30048,
+          "endMs": 30205,
+          "highlight": false
+        },
+        {
+          "w": "evening",
+          "startMs": 30205,
+          "endMs": 30624,
+          "highlight": true
+        },
+        {
+          "w": "fell,",
+          "startMs": 30624,
+          "endMs": 30938,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "Palden Thondup Namgyal",
+      "startMs": 30938,
+      "endMs": 32142,
+      "timestampMs": 30938,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Palden",
+          "startMs": 30938,
+          "endMs": 31304,
+          "highlight": false
+        },
+        {
+          "w": "Thondup",
+          "startMs": 31304,
+          "endMs": 31723,
+          "highlight": false
+        },
+        {
+          "w": "Namgyal",
+          "startMs": 31723,
+          "endMs": 32142,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "put on",
+      "startMs": 32142,
+      "endMs": 32508,
+      "timestampMs": 32142,
+      "confidence": null,
+      "words": [
+        {
+          "w": "put",
+          "startMs": 32142,
+          "endMs": 32351,
+          "highlight": false
+        },
+        {
+          "w": "on",
+          "startMs": 32351,
+          "endMs": 32508,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "his khaki Colonel-in-Chief",
+      "startMs": 32508,
+      "endMs": 33921,
+      "timestampMs": 32508,
+      "confidence": null,
+      "words": [
+        {
+          "w": "his",
+          "startMs": 32508,
+          "endMs": 32717,
+          "highlight": false
+        },
+        {
+          "w": "khaki",
+          "startMs": 32717,
+          "endMs": 33031,
+          "highlight": true
+        },
+        {
+          "w": "Colonel-in-Chief",
+          "startMs": 33031,
+          "endMs": 33921,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "uniform,",
+      "startMs": 33921,
+      "endMs": 34392,
+      "timestampMs": 33921,
+      "confidence": null,
+      "words": [
+        {
+          "w": "uniform,",
+          "startMs": 33921,
+          "endMs": 34392,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "told his",
+      "startMs": 34392,
+      "endMs": 34863,
+      "timestampMs": 34392,
+      "confidence": null,
+      "words": [
+        {
+          "w": "told",
+          "startMs": 34392,
+          "endMs": 34654,
+          "highlight": false
+        },
+        {
+          "w": "his",
+          "startMs": 34654,
+          "endMs": 34863,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "son to",
+      "startMs": 34863,
+      "endMs": 35229,
+      "timestampMs": 34863,
+      "confidence": null,
+      "words": [
+        {
+          "w": "son",
+          "startMs": 34863,
+          "endMs": 35072,
+          "highlight": false
+        },
+        {
+          "w": "to",
+          "startMs": 35072,
+          "endMs": 35229,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "stay back,",
+      "startMs": 35229,
+      "endMs": 35805,
+      "timestampMs": 35229,
+      "confidence": null,
+      "words": [
+        {
+          "w": "stay",
+          "startMs": 35229,
+          "endMs": 35491,
+          "highlight": true
+        },
+        {
+          "w": "back,",
+          "startMs": 35491,
+          "endMs": 35805,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "and walked down",
+      "startMs": 35805,
+      "endMs": 36642,
+      "timestampMs": 35805,
+      "confidence": null,
+      "words": [
+        {
+          "w": "and",
+          "startMs": 35805,
+          "endMs": 36014,
+          "highlight": false
+        },
+        {
+          "w": "walked",
+          "startMs": 36014,
+          "endMs": 36380,
+          "highlight": false
+        },
+        {
+          "w": "down",
+          "startMs": 36380,
+          "endMs": 36642,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "to the",
+      "startMs": 36642,
+      "endMs": 37008,
+      "timestampMs": 36642,
+      "confidence": null,
+      "words": [
+        {
+          "w": "to",
+          "startMs": 36642,
+          "endMs": 36799,
+          "highlight": false
+        },
+        {
+          "w": "the",
+          "startMs": 36799,
+          "endMs": 37008,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "gates alone.",
+      "startMs": 37008,
+      "endMs": 37688,
+      "timestampMs": 37008,
+      "confidence": null,
+      "words": [
+        {
+          "w": "gates",
+          "startMs": 37008,
+          "endMs": 37322,
+          "highlight": true
+        },
+        {
+          "w": "alone.",
+          "startMs": 37322,
+          "endMs": 37688,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "Inside a",
+      "startMs": 38190,
+      "endMs": 38816,
+      "timestampMs": 38190,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Inside",
+          "startMs": 38190,
+          "endMs": 38677,
+          "highlight": false
+        },
+        {
+          "w": "a",
+          "startMs": 38677,
+          "endMs": 38816,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "sentry box,",
+      "startMs": 38816,
+      "endMs": 39651,
+      "timestampMs": 38816,
+      "confidence": null,
+      "words": [
+        {
+          "w": "sentry",
+          "startMs": 38816,
+          "endMs": 39303,
+          "highlight": false
+        },
+        {
+          "w": "box,",
+          "startMs": 39303,
+          "endMs": 39651,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "he found Chhetri's",
+      "startMs": 39651,
+      "endMs": 40972,
+      "timestampMs": 39651,
+      "confidence": null,
+      "words": [
+        {
+          "w": "he",
+          "startMs": 39651,
+          "endMs": 39860,
+          "highlight": false
+        },
+        {
+          "w": "found",
+          "startMs": 39860,
+          "endMs": 40277,
+          "highlight": false
+        },
+        {
+          "w": "Chhetri's",
+          "startMs": 40277,
+          "endMs": 40972,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "body draped in",
+      "startMs": 40972,
+      "endMs": 42016,
+      "timestampMs": 40972,
+      "confidence": null,
+      "words": [
+        {
+          "w": "body",
+          "startMs": 40972,
+          "endMs": 41320,
+          "highlight": false
+        },
+        {
+          "w": "draped",
+          "startMs": 41320,
+          "endMs": 41807,
+          "highlight": false
+        },
+        {
+          "w": "in",
+          "startMs": 41807,
+          "endMs": 42016,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "Sikkim's white-and-crimson national",
+      "startMs": 42016,
+      "endMs": 44519,
+      "timestampMs": 42016,
+      "confidence": null,
+      "words": [
+        {
+          "w": "Sikkim's",
+          "startMs": 42016,
+          "endMs": 42642,
+          "highlight": false
+        },
+        {
+          "w": "white-and-crimson",
+          "startMs": 42642,
+          "endMs": 43893,
+          "highlight": true
+        },
+        {
+          "w": "national",
+          "startMs": 43893,
+          "endMs": 44519,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "flag,",
+      "startMs": 44519,
+      "endMs": 44936,
+      "timestampMs": 44519,
+      "confidence": null,
+      "words": [
+        {
+          "w": "flag,",
+          "startMs": 44519,
+          "endMs": 44936,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "stained dark with",
+      "startMs": 44936,
+      "endMs": 46188,
+      "timestampMs": 44936,
+      "confidence": null,
+      "words": [
+        {
+          "w": "stained",
+          "startMs": 44936,
+          "endMs": 45492,
+          "highlight": false
+        },
+        {
+          "w": "dark",
+          "startMs": 45492,
+          "endMs": 45840,
+          "highlight": false
+        },
+        {
+          "w": "with",
+          "startMs": 45840,
+          "endMs": 46188,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "blood.",
+      "startMs": 46188,
+      "endMs": 46670,
+      "timestampMs": 46188,
+      "confidence": null,
+      "words": [
+        {
+          "w": "blood.",
+          "startMs": 46188,
+          "endMs": 46670,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "In front of",
+      "startMs": 47268,
+      "endMs": 47828,
+      "timestampMs": 47268,
+      "confidence": null,
+      "words": [
+        {
+          "w": "In",
+          "startMs": 47268,
+          "endMs": 47468,
+          "highlight": false
+        },
+        {
+          "w": "front",
+          "startMs": 47468,
+          "endMs": 47648,
+          "highlight": false
+        },
+        {
+          "w": "of",
+          "startMs": 47648,
+          "endMs": 47828,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "watching generals and",
+      "startMs": 47828,
+      "endMs": 48828,
+      "timestampMs": 47828,
+      "confidence": null,
+      "words": [
+        {
+          "w": "watching",
+          "startMs": 47828,
+          "endMs": 48168,
+          "highlight": false
+        },
+        {
+          "w": "generals",
+          "startMs": 48168,
+          "endMs": 48588,
+          "highlight": true
+        },
+        {
+          "w": "and",
+          "startMs": 48588,
+          "endMs": 48828,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "soldiers,",
+      "startMs": 48828,
+      "endMs": 49268,
+      "timestampMs": 48828,
+      "confidence": null,
+      "words": [
+        {
+          "w": "soldiers,",
+          "startMs": 48828,
+          "endMs": 49268,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "the king knelt,",
+      "startMs": 49808,
+      "endMs": 50608,
+      "timestampMs": 49808,
+      "confidence": null,
+      "words": [
+        {
+          "w": "the",
+          "startMs": 49808,
+          "endMs": 49868,
+          "highlight": false
+        },
+        {
+          "w": "king",
+          "startMs": 49868,
+          "endMs": 50088,
+          "highlight": false
+        },
+        {
+          "w": "knelt,",
+          "startMs": 50088,
+          "endMs": 50608,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "dipped his",
+      "startMs": 50608,
+      "endMs": 51148,
+      "timestampMs": 50608,
+      "confidence": null,
+      "words": [
+        {
+          "w": "dipped",
+          "startMs": 50608,
+          "endMs": 50968,
+          "highlight": false
+        },
+        {
+          "w": "his",
+          "startMs": 50968,
+          "endMs": 51148,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "right finger in",
+      "startMs": 51148,
+      "endMs": 52088,
+      "timestampMs": 51148,
+      "confidence": null,
+      "words": [
+        {
+          "w": "right",
+          "startMs": 51148,
+          "endMs": 51328,
+          "highlight": false
+        },
+        {
+          "w": "finger",
+          "startMs": 51328,
+          "endMs": 51848,
+          "highlight": false
+        },
+        {
+          "w": "in",
+          "startMs": 51848,
+          "endMs": 52088,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "the sentry's blood,",
+      "startMs": 52088,
+      "endMs": 52928,
+      "timestampMs": 52088,
+      "confidence": null,
+      "words": [
+        {
+          "w": "the",
+          "startMs": 52088,
+          "endMs": 52188,
+          "highlight": false
+        },
+        {
+          "w": "sentry's",
+          "startMs": 52188,
+          "endMs": 52548,
+          "highlight": false
+        },
+        {
+          "w": "blood,",
+          "startMs": 52548,
+          "endMs": 52928,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "and smeared it",
+      "startMs": 52928,
+      "endMs": 54188,
+      "timestampMs": 52928,
+      "confidence": null,
+      "words": [
+        {
+          "w": "and",
+          "startMs": 52928,
+          "endMs": 53548,
+          "highlight": false
+        },
+        {
+          "w": "smeared",
+          "startMs": 53548,
+          "endMs": 54068,
+          "highlight": true
+        },
+        {
+          "w": "it",
+          "startMs": 54068,
+          "endMs": 54188,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "across his",
+      "startMs": 54188,
+      "endMs": 54708,
+      "timestampMs": 54188,
+      "confidence": null,
+      "words": [
+        {
+          "w": "across",
+          "startMs": 54188,
+          "endMs": 54488,
+          "highlight": false
+        },
+        {
+          "w": "his",
+          "startMs": 54488,
+          "endMs": 54708,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "forehead.",
+      "startMs": 54708,
+      "endMs": 55008,
+      "timestampMs": 54708,
+      "confidence": null,
+      "words": [
+        {
+          "w": "forehead.",
+          "startMs": 54708,
+          "endMs": 55008,
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "text": "It was",
+      "startMs": 55650,
+      "endMs": 55961,
+      "timestampMs": 55650,
+      "confidence": null,
+      "words": [
+        {
+          "w": "It",
+          "startMs": 55650,
+          "endMs": 55783,
+          "highlight": false
+        },
+        {
+          "w": "was",
+          "startMs": 55783,
+          "endMs": 55961,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "an ancient Himalayan",
+      "startMs": 55961,
+      "endMs": 56894,
+      "timestampMs": 55961,
+      "confidence": null,
+      "words": [
+        {
+          "w": "an",
+          "startMs": 55961,
+          "endMs": 56094,
+          "highlight": false
+        },
+        {
+          "w": "ancient",
+          "startMs": 56094,
+          "endMs": 56450,
+          "highlight": false
+        },
+        {
+          "w": "Himalayan",
+          "startMs": 56450,
+          "endMs": 56894,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "blood oath honouring",
+      "startMs": 56894,
+      "endMs": 57827,
+      "timestampMs": 56894,
+      "confidence": null,
+      "words": [
+        {
+          "w": "blood",
+          "startMs": 56894,
+          "endMs": 57161,
+          "highlight": true
+        },
+        {
+          "w": "oath",
+          "startMs": 57161,
+          "endMs": 57383,
+          "highlight": true
+        },
+        {
+          "w": "honouring",
+          "startMs": 57383,
+          "endMs": 57827,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "a fallen Nepalese",
+      "startMs": 57827,
+      "endMs": 58627,
+      "timestampMs": 57827,
+      "confidence": null,
+      "words": [
+        {
+          "w": "a",
+          "startMs": 57827,
+          "endMs": 57916,
+          "highlight": false
+        },
+        {
+          "w": "fallen",
+          "startMs": 57916,
+          "endMs": 58227,
+          "highlight": false
+        },
+        {
+          "w": "Nepalese",
+          "startMs": 58227,
+          "endMs": 58627,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "guard,",
+      "startMs": 58627,
+      "endMs": 58938,
+      "timestampMs": 58627,
+      "confidence": null,
+      "words": [
+        {
+          "w": "guard,",
+          "startMs": 58627,
+          "endMs": 58938,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "and sealing the",
+      "startMs": 58938,
+      "endMs": 59650,
+      "timestampMs": 58938,
+      "confidence": null,
+      "words": [
+        {
+          "w": "and",
+          "startMs": 58938,
+          "endMs": 59116,
+          "highlight": false
+        },
+        {
+          "w": "sealing",
+          "startMs": 59116,
+          "endMs": 59472,
+          "highlight": false
+        },
+        {
+          "w": "the",
+          "startMs": 59472,
+          "endMs": 59650,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "final night of",
+      "startMs": 59650,
+      "endMs": 60317,
+      "timestampMs": 59650,
+      "confidence": null,
+      "words": [
+        {
+          "w": "final",
+          "startMs": 59650,
+          "endMs": 59917,
+          "highlight": false
+        },
+        {
+          "w": "night",
+          "startMs": 59917,
+          "endMs": 60184,
+          "highlight": false
+        },
+        {
+          "w": "of",
+          "startMs": 60184,
+          "endMs": 60317,
+          "highlight": false
+        }
+      ]
+    },
+    {
+      "text": "a three-hundred-year dynasty.",
+      "startMs": 60317,
+      "endMs": 61650,
+      "timestampMs": 60317,
+      "confidence": null,
+      "words": [
+        {
+          "w": "a",
+          "startMs": 60317,
+          "endMs": 60406,
+          "highlight": false
+        },
+        {
+          "w": "three-hundred-year",
+          "startMs": 60406,
+          "endMs": 61250,
+          "highlight": false
+        },
+        {
+          "w": "dynasty.",
+          "startMs": 61250,
+          "endMs": 61650,
+          "highlight": true
+        }
+      ]
+    }
+  ]
+}
