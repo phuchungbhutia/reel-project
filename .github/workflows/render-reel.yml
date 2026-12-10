@@ -81,6 +81,8 @@ jobs:
 
       - name: Mux + QA audit (BloodOath1975)
         if: inputs.composition == 'BloodOath1975'
+        env:
+          EXPECTED_SIZE: ${{ inputs.quality == '2k' && '1440x2560' || '1080x1920' }}
         run: |
           MIX="reel-assets/blood-oath-1975/mix.wav"
           SHOTS="reel-assets/blood-oath-1975/shots.json"
@@ -94,7 +96,7 @@ jobs:
             out/blood-oath-1975/qa "$SHOTS"
 
       - name: Upload BloodOath1975 master
-        if: inputs.composition == 'BloodOath1975'
+        if: ${{ always() && inputs.composition == 'BloodOath1975' }}
         uses: actions/upload-artifact@v4
         with:
           name: blood-oath-1975-${{ inputs.quality }}
@@ -102,7 +104,7 @@ jobs:
             out/blood-oath-1975/final_2k.mp4
             out/blood-oath-1975/qa/report.md
             out/blood-oath-1975/qa/sheet_final.jpg
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14
 
       # ---------------- MyReel (eco): render + loudnorm finish ----------------
@@ -124,10 +126,10 @@ jobs:
           ffprobe -hide_banner out/reel-final.mp4 2>&1 | grep -E "Duration|Stream"
 
       - name: Upload MyReel master
-        if: inputs.composition == 'MyReel'
+        if: ${{ always() && inputs.composition == 'MyReel' }}
         uses: actions/upload-artifact@v4
         with:
           name: myreel-eco-${{ inputs.quality }}
           path: out/reel-final.mp4
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14

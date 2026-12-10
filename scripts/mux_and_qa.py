@@ -17,6 +17,7 @@ no wrapped_avframe encoder), so black/freeze detection is done by extracting
 probe frames with -ss seeks and measuring luminance with Pillow instead.
 """
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -123,8 +124,13 @@ def main() -> int:
     check("streams", v.get("codec_name") == "h264" and a.get("codec_name") == "aac",
           f"video={v.get('codec_name')} {v.get('width')}x{v.get('height')} {v.get('pix_fmt')} @{v.get('avg_frame_rate')}; "
           f"audio={a.get('codec_name')} {a.get('sample_rate')}Hz {a.get('channels')}ch")
-    check("size_2k", v.get("width") == 1440 and v.get("height") == 2560,
-          f"{v.get('width')}x{v.get('height')} (expect 1440x2560)")
+    exp = os.environ.get("EXPECTED_SIZE", "1440x2560")
+    try:
+        ew, eh = (int(x) for x in exp.lower().split("x"))
+    except ValueError:
+        ew, eh = 1440, 2560
+    check("size_2k", v.get("width") == ew and v.get("height") == eh,
+          f"{v.get('width')}x{v.get('height')} (expect {ew}x{eh})")
 
     vd, ad = stream_duration(final, "v:0"), stream_duration(final, "a:0")
     check("av_sync", abs(vd - ad) <= 0.15, f"video={vd:.3f}s audio={ad:.3f}s delta={abs(vd-ad):.3f}s")
