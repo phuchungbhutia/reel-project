@@ -25,9 +25,25 @@ VOICE = "en-US-AndrewMultilingualNeural"
 PITCH = "-3Hz"
 FPS = 30
 
-FFPROBE = ROOT / "node_modules/@remotion/compositor-win32-x64-msvc/ffprobe.exe"
-if not FFPROBE.exists():
-    FFPROBE = shutil.which("ffprobe") or "ffprobe"
+def _resolve_tool(name: str) -> Path:
+    """ffmpeg/ffprobe resolution: system PATH first, then Remotion's bundled
+    compositor binaries (win32/darwin/linux) from node_modules. Keeps the
+    pipeline portable — Windows needs nothing extra; macOS/Linux can use the
+    bundled compositor or a system ffmpeg from brew/apt."""
+    on_path = shutil.which(name)
+    if on_path:
+        return Path(on_path)
+    subs = [("compositor-win32-x64-msvc", ".exe"), ("compositor-darwin-arm64", ""),
+            ("compositor-darwin-x64", ""), ("compositor-linux-x64-gnu", "")]
+    for sub, ext in subs:
+        cand = ROOT / "node_modules/@remotion" / sub / f"{name}{ext}"
+        if cand.exists():
+            return cand
+    return Path(name)
+
+
+FFPROBE = _resolve_tool("ffprobe")
+FFMPEG_EXE = _resolve_tool("ffmpeg")
 
 # Nominal beat targets from narration_timed.txt + shot direction (shotlist.md)
 BEATS_META = [
@@ -86,7 +102,7 @@ def clamp_rate(v: float, lo: float = -35, hi: float = 50) -> int:
 _WHISPER = None
 
 
-FFMPEG_EXE = ROOT / "node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"
+# FFMPEG_EXE resolved at top of file via _resolve_tool()
 
 
 def whisper_word_times(mp3: Path) -> list[dict]:

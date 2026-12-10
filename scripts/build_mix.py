@@ -12,6 +12,7 @@ Outputs: out/blood-oath-1975/{voice_eq,score,sfx,mix}.wav  (mix.wav is the deliv
 Run: python scripts/build_mix.py
 """
 import json
+import shutil
 import subprocess
 import sys
 import wave
@@ -24,8 +25,25 @@ from scipy.signal import butter, sosfilt
 ROOT = Path(__file__).resolve().parent.parent
 SLUG = "blood-oath-1975"
 OUT = ROOT / "out" / SLUG
-FFMPEG = ROOT / "node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"
-FFPROBE = ROOT / "node_modules/@remotion/compositor-win32-x64-msvc/ffprobe.exe"
+def _resolve_tool(name: str) -> Path:
+    """ffmpeg/ffprobe resolution: system PATH first, then Remotion's bundled
+    compositor binaries (win32/darwin/linux) from node_modules. Keeps the
+    pipeline portable — Windows needs nothing extra; macOS/Linux can use the
+    bundled compositor or a system ffmpeg from brew/apt."""
+    on_path = shutil.which(name)
+    if on_path:
+        return Path(on_path)
+    subs = [("compositor-win32-x64-msvc", ".exe"), ("compositor-darwin-arm64", ""),
+            ("compositor-darwin-x64", ""), ("compositor-linux-x64-gnu", "")]
+    for sub, ext in subs:
+        cand = ROOT / "node_modules/@remotion" / sub / f"{name}{ext}"
+        if cand.exists():
+            return cand
+    return Path(name)
+
+
+FFMPEG = _resolve_tool("ffmpeg")
+FFPROBE = _resolve_tool("ffprobe")
 SR = 48000
 RNG = np.random.default_rng(19750409)
 

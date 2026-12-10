@@ -116,7 +116,7 @@ reel-project/
 ## Prerequisites
 
 - **Node ≥ 20.19** and npm; **Python 3.11+** (`pip install -r requirements.txt` — edge-tts, faster-whisper, numpy, scipy, Pillow)
-- **Windows + PowerShell** recommended: several scripts resolve Remotion's bundled ffmpeg at `node_modules\@remotion\compositor-win32-x64-msvc\ffmpeg.exe`. On macOS/Linux, point the `FFMPEG`/`FFPROBE` constants in the Python scripts at your own ffmpeg.
+- **Any desktop OS** (Windows smoothest; macOS/Linux supported): the Python scripts auto-resolve ffmpeg/ffprobe — system `PATH` first, then Remotion's bundled compositor binaries from `node_modules` (win32/darwin/linux). PowerShell snippets in the docs translate 1:1 to bash/zsh (`;` → `&&`); the eco-reel `.ps1` helpers are Windows-only, the Blood Oath Python/Node path is cross-platform.
 - A folder path **without spaces** (Remotion's project scaffolding rejects paths like `Default Project`).
 
 ## Quick Start
