@@ -8,3 +8,5 @@ out
 .remotion-tmp/
 qa/
 *.log
+__pycache__/
+*.pyc
