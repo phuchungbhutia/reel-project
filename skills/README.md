@@ -12,6 +12,7 @@ This folder vendors the agent skills this repository's pipeline was built with, 
 | `edge-tts` | Neural text-to-speech used for narration (`en-US-AndrewMultilingualNeural`). |
 | `audio-mixing-mastering` | Loudness/true-peak-aware mixing & mastering guidance behind `scripts/build_mix.py`. |
 | `ffmpeg-media-finishing` | Final encode/mux/QA finishing behind `scripts/mux_and_qa.py`. |
+| `githubfixer` | **Our own skill:** audit/repair/publish any repo — fresh-clone build verification, templated README (meta-prompt format), `troubleshoot.md`, LICENSE/CI hygiene, `gh` publish + artifact proof. Born from packaging this repo. |
 | `remotion-render` | Remotion render/export workflow used for stills and the 2K master. |
 | `remotion-best-practices` | General Remotion component/composition guidance. |
 | `cartoon-short-studio` | Remotion + Three.js 2D-on-3D studio bootstrap/verification companion. |

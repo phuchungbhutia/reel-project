@@ -54,7 +54,7 @@ Two finished reels live here:
 - **Fast pre-render QA** — one-bundle contact-sheet stills (`scripts/fast-stills.mjs`) to catch clipping/overlap before spending a 10-minute render
 - **2K finishing + full audit** — limited-range conversion (platforms don't wash out full-range renders), copy-accurate frame count, loudness/true-peak/LRA, black/white/frozen probe scan, contact sheet + Markdown report (`scripts/mux_and_qa.py`)
 - **Publishing kits** — platform-specific titles, captions, descriptions, and hashtags for Instagram/Facebook/YouTube Shorts in `publish/`
-- **Vendored agent skills** — the 9 skills used to build these reels live in [`skills/`](skills/README.md) (with this project's 2026-12-10 production updates baked in), so the whole workflow reproduces from a fresh clone
+- **Vendored agent skills** — the agent skills used to build these reels live in [`skills/`](skills/README.md) (with this project's 2026-12-10 production updates baked in), so the whole workflow reproduces from a fresh clone. Includes our own **`githubfixer`** skill: audit/repair/publish any repo with templated README + `troubleshoot.md` + fresh-clone verification.
 
 ## Tech Stack
 
@@ -92,6 +92,7 @@ reel-project/
 │   ├── animation-styles/      # + pixel-RPG production note
 │   └── edge-tts/ audio-mixing-mastering/ ffmpeg-media-finishing/
 │       remotion-render/ remotion-best-practices/ cartoon-short-studio/
+│       githubfixer/           # repo audit/fix/README/troubleshoot/publish skill
 ├── scripts/
 │   ├── synth_blood_oath.py    # STEP 1 · TTS + whisper alignment → timing files
 │   ├── build_mix.py           # STEP 2 · score/SFX/voice mix → mix.wav (TP-safe)
@@ -224,7 +225,7 @@ Live charts: [commit activity](https://github.com/phuchungbhutia/reel-project/gr
 
 ## Agent Skills
 
-The 9 agent skills used to produce these reels are vendored in [`skills/`](skills/README.md) — each folder is a self-contained skill (`SKILL.md` + references/templates/scripts, binaries excluded), including this project's own 2026-12-10 updates: the Blood Oath production lessons in `cartoon-3d-short`, the Fredoka pill-badge caption system in `remotion-captions`, and the pixel-RPG note in `animation-styles`. Install them project-locally (`.agents/skills/`) or globally (`~/.agents/skills/`) per the instructions in [`skills/README.md`](skills/README.md).
+The 10 agent skills used to produce these reels are vendored in [`skills/`](skills/README.md) — each folder is a self-contained skill (`SKILL.md` + references/templates/scripts, binaries excluded), including this project's own 2026-12-10 updates: the Blood Oath production lessons in `cartoon-3d-short`, the Fredoka pill-badge caption system in `remotion-captions`, and the pixel-RPG note in `animation-styles`. Install them project-locally (`.agents/skills/`) or globally (`~/.agents/skills/`) per the instructions in [`skills/README.md`](skills/README.md).
 
 ## Contributing
 
