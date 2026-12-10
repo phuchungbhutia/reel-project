@@ -115,7 +115,7 @@ reel-project/
 
 ## Prerequisites
 
-- **Node ≥ 20.19** and npm; **Python 3.11+** with `numpy`, `edge-tts`, `faster-whisper` (`pip install edge-tts faster-whisper numpy pillow`)
+- **Node ≥ 20.19** and npm; **Python 3.11+** (`pip install -r requirements.txt` — edge-tts, faster-whisper, numpy, scipy, Pillow)
 - **Windows + PowerShell** recommended: several scripts resolve Remotion's bundled ffmpeg at `node_modules\@remotion\compositor-win32-x64-msvc\ffmpeg.exe`. On macOS/Linux, point the `FFMPEG`/`FFPROBE` constants in the Python scripts at your own ffmpeg.
 - A folder path **without spaces** (Remotion's project scaffolding rejects paths like `Default Project`).
 

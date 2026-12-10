@@ -1,0 +1,8 @@
+# Python dependencies for the audio-first pipeline scripts
+# (scripts/synth_blood_oath.py, build_mix.py, mux_and_qa.py, contact_sheet.py)
+# Install:  pip install -r requirements.txt
+edge-tts>=7.0
+faster-whisper>=1.0
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0

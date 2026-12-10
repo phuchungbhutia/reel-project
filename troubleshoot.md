@@ -46,6 +46,17 @@ npx remotion render BloodOath1975 out/blood-oath-1975/video_silent.mp4 --scale=1
 - **Cause:** `out/` is inside the tsconfig include graph.
 - **Fix:** name scratch files `.txt`.
 
+### 1.7 Vendored skill templates break `tsc` after cloning fresh
+- **Problem:** `npm run lint` fails with `Cannot find module 'three'` / `@remotion/google-fonts/Inter` inside `skills/cartoon-3d-short/templates/...` even though the project code is untouched.
+- **Cause:** the default tsconfig has no `include`, so `tsc` type-checks **every** `.ts/.tsx` in the repo — including example/template files vendored under `skills/`, which reference packages this project doesn't install.
+- **Fix:** exclude the vendored skills from the project graph in `tsconfig.json`:
+
+```json
+"exclude": ["remotion.config.ts", "node_modules", "skills"]
+```
+
+Verified with a fresh clone: `npm ci` → `npm run lint` passes once `skills/` is excluded. (ESLint only runs on `src/`, so it was never affected.)
+
 ---
 
 ## 2. Narration synthesis (TTS + word timings)
